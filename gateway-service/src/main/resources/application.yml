@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: ms-curso
+              uri: http://localhost:8081
+              predicates:
+                - Path=/api/cursos/**
+              filters:
+                - StripPrefix=1
+            - id: ms-matricula
+              uri: http://localhost:8082
+              predicates:
+                - Path=/api/matriculas/**
+              filters:
+                - StripPrefix=1
+          default-filters:
+            - AddRequestHeader=Usuario, Aaron
