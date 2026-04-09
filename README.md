@@ -123,25 +123,7 @@ spring:
 ### gateway-service
 - Spring Cloud Gateway Server Webflux
 
-## Respuestas de Reflexión
 
-### 1. ¿Qué problema resuelve el Gateway?
-El API Gateway centraliza el acceso a múltiples microservicios, evitando que el cliente conozca las URLs internas de cada servicio. Actúa como puerta de entrada única.
-
-### 2. ¿Qué ventajas tiene?
-- **Seguridad unificada**: Control de acceso centralizado
-- **Logging centralizado**: Trazabilidad de todas las peticiones
-- **Balanceo de carga**: Distribución de solicitudes
-- **Transformación de requests/responses**: Modificación dinámica
-- **Desacoplamiento**: El cliente no necesita conocer los servicios internos
-
-### 3. ¿Diferencia Gateway vs Discovery?
-- **Gateway**: Punto de entrada que enruta requests (implementación actual)
-- **Discovery** (Eureka): Registra y descubre microservicios automáticamente para escalabilidad dinámica
-
-## Autores
-
-- Proyecto desarrollado como parte de la Guía Autónoma - Sesión 04
 
 ## Licencia
 
